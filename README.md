@@ -1,23 +1,24 @@
 # app-icon-generator
 
-app store で使用する画像のサイズを一斉に生成するブラウザアプリ
+App Store と Xcode `AppIcon.appiconset` で使う iOS アプリアイコンを一括生成するブラウザアプリです。
 
 ## app
 [app-icon-generator](https://i-icc.github.io/app-icon-generator)
 
 ## 開発環境
-ローカルで `yarn dev` を実行する前に、Node.js に同梱されている Corepack を有効化して Yarn 4.9.1 を使う必要があります。
+Node.js と npm で起動できます。画像処理はブラウザ内で完結し、サーバー API は使いません。
 
 ```bash
-# 一度だけ実行すれば OK
-corepack enable
-
-# 念のため要求バージョンを取得してアクティブ化
-corepack prepare yarn@4.9.1 --activate
-
-# 依存関係のインストールと開発サーバー起動
-yarn install
-yarn dev
+npm install
+npm run dev
 ```
 
-Corepack が使えない環境の場合は `npm install` → `npm run dev` でも動作しますが、lock ファイルとの整合性のために Corepack + Yarn を推奨しています。
+## ビルド
+
+GitHub Pages でホストしやすいように、静的ファイルを `docs/` に出力します。
+
+```bash
+npm run build
+```
+
+GitHub Pages は repository の `main` ブランチ `/docs` を公開元に設定してください。

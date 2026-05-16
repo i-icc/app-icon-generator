@@ -12,12 +12,15 @@
 
 # testing
 /coverage
+/.playwright-mcp/
+app-icon-generator-*.png
 
 # next.js
 /.next/
 
 # production
 /build
+/dist
 
 # misc
 .DS_Store
@@ -37,4 +40,3 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
-next-env.d.ts
